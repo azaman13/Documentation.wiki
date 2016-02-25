@@ -24,6 +24,6 @@ _Original Data Path_: /p/twitter7/spot_crime_data/spot_crime_data
 
 _Source: http://mcsafetyfeed.org/ This data is free!_
 
-_Original Data Path_: /p/twitter7/spot_crime_data/spot_crime_data
+_Original Data Path_: /p/twitter7/mc_safety_feed
 
 ***
