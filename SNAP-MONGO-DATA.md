@@ -10,6 +10,9 @@ _Source_: this data set is collected from Bryx.
 
 _Original Data Path_: /p/twitter7/bryx_data/
 
+_Database Name_: bryx_fire
+
+_Collection(s)_: fire_calls
 ***
 
 ## Crime related data from greater Rochester Area
@@ -17,6 +20,10 @@ _Original Data Path_: /p/twitter7/bryx_data/
 _Source: Crimespot, got permission from their customer support to use these data!_
 
 _Original Data Path_: /p/twitter7/spot_crime_data/spot_crime_data
+
+_Database Name_: 
+
+_Collection(s)_: 
 
 ***
 
@@ -26,4 +33,7 @@ _Source: http://mcsafetyfeed.org/ This data is free!_
 
 _Original Data Path_: /p/twitter7/mc_safety_feed
 
+_Database_: mc_safety_feed
+
+_Collection(s)_: crimes
 ***
