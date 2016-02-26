@@ -3,6 +3,62 @@ Data path for mongo: /p/twitter8/mongodb
 You will never have to touch this**
 ***
 
+
+## Crime related data from **all over the USA**
+
+_Source: Crimespot, got permission from their customer support to use these data!_
+
+_Original Data Path_: /p/twitter7/spot_crime_data/spot_crime_data
+
+_Database Name_: spotcrime
+
+_Collection(s)_: crimes
+
+_number of documents_: 1071603 (from year 2007 to 2010)
+
+Sample data looks like the following:
+```
+{
+    "_id" : ObjectId("56d0a1cda14ac0088e7ef72e"),
+    "description" : "INJURED PERSON\nCOMP INJURED ANKLE DURING PERFORMANCE OF DUTIES\nPremise:920 - APARTMENT",
+    "latitude" : "32.71195000000000",
+    "link" : "http://spotcrime.com/crime/501456-e35f7eeec78ae4f7049da0d7b53da93c",
+    "address" : "1 S MURDEAU LN, DALLAS, TX",
+    "date" : "2008-04-01 12:28 AM",
+    "type" : "Other",
+    "longitude " : "-96.69320500000000"
+}
+```
+
+***
+
+## Monroe County Feed Data
+
+_Source: http://mcsafetyfeed.org/ This data is free!_
+
+_Original Data Path_: /p/twitter7/mc_safety_feed
+
+_Database_: mc_safety_feed
+
+_Collection(s)_: safety_feed
+
+Sample document:
+
+```
+{
+    "_id" : ObjectId("56c382997c20cc2ec2d2ef8d"),
+    "itemid" : "EROP130093596",
+    "agencyname" : "East Rochester Police",
+    "fulladdress" : "1, Upper Crescent, East Rochester Town, Monroe, New York, 14445, United States of America",
+    "publishtime" : "23:53:00",
+    "publishdate" : "2013-01-09",
+    "lat" : "43.115829",
+    "lng" : "-77.498204",
+    "event" : "Dangerous condition"
+}
+```
+***
+
 ## SNAP FIRE and 911 Emergency Data
 Description: This docs contain the details about the 911 emergency data from Fire Departments, EMS and other agencies.
 
@@ -209,57 +265,3 @@ Sample json document:
 ```
 ***
 
-## Crime related data from **all over the USA**
-
-_Source: Crimespot, got permission from their customer support to use these data!_
-
-_Original Data Path_: /p/twitter7/spot_crime_data/spot_crime_data
-
-_Database Name_: spotcrime
-
-_Collection(s)_: crimes
-
-_number of documents_: 1071603 (from year 2007 to 2010)
-
-Sample data looks like the following:
-```
-{
-    "_id" : ObjectId("56d0a1cda14ac0088e7ef72e"),
-    "description" : "INJURED PERSON\nCOMP INJURED ANKLE DURING PERFORMANCE OF DUTIES\nPremise:920 - APARTMENT",
-    "latitude" : "32.71195000000000",
-    "link" : "http://spotcrime.com/crime/501456-e35f7eeec78ae4f7049da0d7b53da93c",
-    "address" : "1 S MURDEAU LN, DALLAS, TX",
-    "date" : "2008-04-01 12:28 AM",
-    "type" : "Other",
-    "longitude " : "-96.69320500000000"
-}
-```
-
-***
-
-## Monroe County Feed Data
-
-_Source: http://mcsafetyfeed.org/ This data is free!_
-
-_Original Data Path_: /p/twitter7/mc_safety_feed
-
-_Database_: mc_safety_feed
-
-_Collection(s)_: safety_feed
-
-Sample document:
-
-```
-{
-    "_id" : ObjectId("56c382997c20cc2ec2d2ef8d"),
-    "itemid" : "EROP130093596",
-    "agencyname" : "East Rochester Police",
-    "fulladdress" : "1, Upper Crescent, East Rochester Town, Monroe, New York, 14445, United States of America",
-    "publishtime" : "23:53:00",
-    "publishdate" : "2013-01-09",
-    "lat" : "43.115829",
-    "lng" : "-77.498204",
-    "event" : "Dangerous condition"
-}
-```
-***
