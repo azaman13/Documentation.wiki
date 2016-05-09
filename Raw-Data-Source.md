@@ -9,4 +9,4 @@ and Mongo collection name: mc_safety_feed
 * Spot crime data: This data set covers incident and crime reports from all over USA. Raw data is in _/p/twitter7/spot_crime_data/_ It contains data from 2007 to 2010. Mongo collection name: spotcrime
 
 * Rochester housing data from Realtor.com: source is in _/p59/twitter7/rochester_housing/realtor_dot_com/_
- This data is not imported to Mongo db yet
+ This data is not imported to Mongo db yet. There are approximately 2100 records (i.e address, price and lat/long) in these files.
